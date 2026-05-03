@@ -17,6 +17,8 @@ Support of intesishome cloud devices.
 ### 0.1.3 (2018_06_04)
 * (maxtox) initial release
 
+[Older changelogs can be found there](CHANGELOG_OLD.md)
+
 ## License
 The MIT License (MIT)
 
