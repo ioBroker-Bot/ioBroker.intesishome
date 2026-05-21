@@ -14,6 +14,10 @@ Support of intesishome cloud devices.
 
 ## Changelog
 
+
+### **WORK IN PROGRESS**
+- (ioBroker-Bot) Adapter requires js-controller >= 6.0.11 now.
+
 ### 0.1.3 (2018_06_04)
 * (maxtox) initial release
 

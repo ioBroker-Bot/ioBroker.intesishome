@@ -1,81 +1,90 @@
 {
-    "common": {
-        "name": "intesishome",
-        "version": "0.1.3",
-        "news": {
-            "0.1.3": {
-                "en": "initial release",
-                "de": "Erstveröffentlichung",
-                "ru": "Начальная версия",
-                "pt": "lançamento inicial",
-                "nl": "Eerste uitgave",
-                "fr": "Première version",
-                "it": "Versione iniziale",
-                "es": "Versión inicial"
-            }
-        },
-        "title": {
-            "en": "Intesishome cloud",
-            "de": "Intesishome cloud",
-            "ru": "Intesishome cloud",
-            "pt": "Intesishome cloud",
-            "nl": "Intesishome cloud",
-            "fr": "Intesishome cloud",
-            "it": "Intesishome cloud",
-            "es": "Intesishome cloud"
-        },
-        "desc": {
-            "en": "Read and control air condition and heat pumps via intesishome cloud",
-            "de": "Lesen und steuern Sie Klimaanlagen und Wärmepumpen über eine interessante Cloud",
-            "ru": "Прочитайте и контролируйте кондиционирование воздуха и тепловые насосы через обычное облако",
-            "pt": "Leia e controle o ar e as bombas de calor através de uma nuvem intesishome",
-            "nl": "Leest en controleert de luchttoestand en warmtepompen via een intesishome wolk",
-            "fr": "Lire et contrôler l'état de l'air et les pompes à chaleur via intesishome cloud",
-            "it": "Leggi e controlla le condizioni dell'aria e le pompe di calore tramite una nuvola intesishome",
-            "es": "Lea y controle el aire acondicionado y las bombas de calor a través de la nube intesishome"
-        },
-        "authors": [
-            "maxtox <maxtox@gmx.de>"
-        ],
-        "platform": "Javascript/Node.js",
-        "mode": "daemon",
-        "icon": "intesishome.png",
-        "materialize": true,
-        "extIcon": "https://raw.githubusercontent.com/maxtox/ioBroker.intesishome/master/admin/intesishome.png",
-        "keywords": ["intesishome", "vis", "GUI", "graphical", "scada"],
-        "readme": "https://github.com/maxtox/ioBroker.intesishome/blob/master/README.md",
-        "loglevel": "info",
-        "license": "MIT",
-        "type": "climate-control"
+  "common": {
+    "name": "intesishome",
+    "version": "0.1.3",
+    "news": {
+      "0.1.3": {
+        "en": "initial release",
+        "de": "Erstveröffentlichung",
+        "ru": "Начальная версия",
+        "pt": "lançamento inicial",
+        "nl": "Eerste uitgave",
+        "fr": "Première version",
+        "it": "Versione iniziale",
+        "es": "Versión inicial"
+      }
     },
-    "native": {
-        "username": "",
-        "password": ""
+    "title": {
+      "en": "Intesishome cloud",
+      "de": "Intesishome cloud",
+      "ru": "Intesishome cloud",
+      "pt": "Intesishome cloud",
+      "nl": "Intesishome cloud",
+      "fr": "Intesishome cloud",
+      "it": "Intesishome cloud",
+      "es": "Intesishome cloud"
     },
-    "objects": [
-
+    "desc": {
+      "en": "Read and control air condition and heat pumps via intesishome cloud",
+      "de": "Lesen und steuern Sie Klimaanlagen und Wärmepumpen über eine interessante Cloud",
+      "ru": "Прочитайте и контролируйте кондиционирование воздуха и тепловые насосы через обычное облако",
+      "pt": "Leia e controle o ar e as bombas de calor através de uma nuvem intesishome",
+      "nl": "Leest en controleert de luchttoestand en warmtepompen via een intesishome wolk",
+      "fr": "Lire et contrôler l'état de l'air et les pompes à chaleur via intesishome cloud",
+      "it": "Leggi e controlla le condizioni dell'aria e le pompe di calore tramite una nuvola intesishome",
+      "es": "Lea y controle el aire acondicionado y las bombas de calor a través de la nube intesishome"
+    },
+    "authors": [
+      "maxtox <maxtox@gmx.de>"
     ],
-    "instanceObjects": [
-        {
-            "_id": "info",
-            "type": "channel",
-            "common": {
-                "name": "Information"
-            },
-            "native": {}
-        },
-        {
-            "_id": "info.connection",
-            "type": "state",
-            "common": {
-                "role": "indicator.connected",
-                "name": "If connected to intesishome",
-                "type": "boolean",
-                "read": true,
-                "write": false,
-                "def": false
-            },
-            "native": {}
-        }
+    "platform": "Javascript/Node.js",
+    "mode": "daemon",
+    "icon": "intesishome.png",
+    "materialize": true,
+    "extIcon": "https://raw.githubusercontent.com/maxtox/ioBroker.intesishome/master/admin/intesishome.png",
+    "keywords": [
+      "intesishome",
+      "vis",
+      "GUI",
+      "graphical",
+      "scada"
+    ],
+    "readme": "https://github.com/maxtox/ioBroker.intesishome/blob/master/README.md",
+    "loglevel": "info",
+    "license": "MIT",
+    "type": "climate-control",
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
     ]
+  },
+  "native": {
+    "username": "",
+    "password": ""
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "role": "indicator.connected",
+        "name": "If connected to intesishome",
+        "type": "boolean",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    }
+  ]
 }
